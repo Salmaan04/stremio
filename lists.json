@@ -1,0 +1,60 @@
+{
+  "name": "Salmaan's Catalog",
+  "rows": [
+    { "id": "trending", "name": "Trending", "type": "series",
+      "tmdb": "trending/tv/week" },
+
+    { "id": "popular", "name": "Popular", "type": "movie",
+      "tmdb": "discover/movie?sort_by=popularity.desc&vote_count.gte=100" },
+
+    { "id": "recommended", "name": "Recommended", "type": "movie",
+      "titles": ["Whiplash", "Parasite", "The Prestige", "Interstellar", "Prisoners",
+                 "Nightcrawler", "Arrival", "Drive (2011)", "Gone Girl", "Sicario",
+                 "Inception", "The Social Network", "Mad Max: Fury Road", "Blade Runner 2049",
+                 "Spider-Man: Into the Spider-Verse", "Knives Out", "Get Out", "Oldboy (2003)",
+                 "No Country for Old Men", "Dune (2021)"] },
+
+    { "id": "binge", "name": "Binge Watch", "type": "series",
+      "titles": ["Chernobyl", "Severance", "Stranger Things", "Squid Game", "Dark (2017)",
+                 "The Queen's Gambit", "Money Heist", "Mindhunter", "Black Mirror", "The Bear",
+                 "Shogun (2024)", "The Last of Us", "Arcane", "Adolescence", "Baby Reindeer",
+                 "Fleabag", "Normal People", "Sherlock", "Ozark", "The Boys"] },
+
+    { "id": "imdb-top-movies", "name": "IMDb Top Rated", "type": "movie",
+      "titles": ["The Shawshank Redemption", "The Godfather", "The Dark Knight",
+                 "The Godfather Part II", "12 Angry Men (1957)", "Schindler's List",
+                 "The Lord of the Rings: The Return of the King", "Pulp Fiction",
+                 "The Lord of the Rings: The Fellowship of the Ring", "The Good, the Bad and the Ugly",
+                 "Forrest Gump", "Fight Club", "The Lord of the Rings: The Two Towers", "Inception",
+                 "The Empire Strikes Back", "The Matrix", "Goodfellas",
+                 "One Flew Over the Cuckoo's Nest", "Interstellar", "Se7en"] },
+
+    { "id": "imdb-top-series", "name": "IMDb Top Rated", "type": "series",
+      "titles": ["Breaking Bad", "Planet Earth II", "Planet Earth (2006)", "Band of Brothers",
+                 "Chernobyl", "The Wire", "Avatar: The Last Airbender (2005)", "Blue Planet II",
+                 "The Sopranos", "Cosmos: A Spacetime Odyssey", "Cosmos (1980)", "Our Planet",
+                 "Game of Thrones", "The World at War", "Bluey (2018)",
+                 "Fullmetal Alchemist: Brotherhood", "Rick and Morty", "Life (2009)",
+                 "The Last Dance", "Attack on Titan"] },
+
+    { "id": "crime", "name": "Crime", "type": "series",
+      "titles": ["Breaking Bad", "The Wire", "Peaky Blinders", "Narcos", "The Sopranos",
+                 "Better Call Saul", "True Detective", "Fargo", "Line of Duty", "Top Boy (2011)",
+                 "Boardwalk Empire", "Happy Valley", "Narcos: Mexico", "Gomorrah", "Dexter",
+                 "Sacred Games", "Luther", "The Night Of", "Mare of Easttown", "Gangs of London"] },
+
+    { "id": "sitcoms", "name": "Sitcoms", "type": "series",
+      "titles": ["The Office (2005)", "Friends", "Brooklyn Nine-Nine", "Parks and Recreation",
+                 "Seinfeld", "How I Met Your Mother", "Modern Family", "The Big Bang Theory",
+                 "Arrested Development", "It's Always Sunny in Philadelphia", "Community",
+                 "Schitt's Creek", "The Inbetweeners (2008)", "Peep Show", "Only Fools and Horses",
+                 "Still Game", "Fawlty Towers", "Ted Lasso", "What We Do in the Shadows (2019)",
+                 "Abbott Elementary"] },
+
+    { "id": "bollywood", "name": "Bollywood", "type": "movie",
+      "tmdb": "discover/movie?with_original_language=hi&sort_by=vote_count.desc" },
+
+    { "id": "anime", "name": "Anime", "type": "series",
+      "tmdb": "discover/tv?with_genres=16&with_original_language=ja&sort_by=vote_count.desc" }
+  ]
+}
