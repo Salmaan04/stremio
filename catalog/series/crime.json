@@ -1,0 +1,144 @@
+{
+ "metas": [
+  {
+   "id": "tt0903747",
+   "type": "series",
+   "name": "Breaking Bad",
+   "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+   "releaseInfo": "2008"
+  },
+  {
+   "id": "tt0306414",
+   "type": "series",
+   "name": "The Wire",
+   "poster": "https://image.tmdb.org/t/p/w342/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
+   "releaseInfo": "2002"
+  },
+  {
+   "id": "tt2442560",
+   "type": "series",
+   "name": "Peaky Blinders",
+   "poster": "https://image.tmdb.org/t/p/w342/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+   "releaseInfo": "2013"
+  },
+  {
+   "id": "tt2707408",
+   "type": "series",
+   "name": "Narcos",
+   "poster": "https://image.tmdb.org/t/p/w342/rTmal9fDbwh5F0waol2hq35U4ah.jpg",
+   "releaseInfo": "2015"
+  },
+  {
+   "id": "tt0141842",
+   "type": "series",
+   "name": "The Sopranos",
+   "poster": "https://image.tmdb.org/t/p/w342/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
+   "releaseInfo": "1999"
+  },
+  {
+   "id": "tt3032476",
+   "type": "series",
+   "name": "Better Call Saul",
+   "poster": "https://image.tmdb.org/t/p/w342/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+   "releaseInfo": "2015"
+  },
+  {
+   "id": "tt2356777",
+   "type": "series",
+   "name": "True Detective",
+   "poster": "https://image.tmdb.org/t/p/w342/cuV2O5ZyDLHSOWzg3nLVljp1ubw.jpg",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt2802850",
+   "type": "series",
+   "name": "Fargo",
+   "poster": "https://image.tmdb.org/t/p/w342/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt2303687",
+   "type": "series",
+   "name": "Line of Duty",
+   "poster": "https://image.tmdb.org/t/p/w342/pBAp7VfKVQKQIiLRJHZSMGtyXAB.jpg",
+   "releaseInfo": "2012"
+  },
+  {
+   "id": "tt1830379",
+   "type": "series",
+   "name": "Top Boy",
+   "poster": "https://image.tmdb.org/t/p/w342/iBqgEMnbleoeLqdadlvBGDxVvKb.jpg",
+   "releaseInfo": "2011"
+  },
+  {
+   "id": "tt0979432",
+   "type": "series",
+   "name": "Boardwalk Empire",
+   "poster": "https://image.tmdb.org/t/p/w342/zyHLWVmqS8m7bxABJjcDFMYLdF8.jpg",
+   "releaseInfo": "2010"
+  },
+  {
+   "id": "tt3428912",
+   "type": "series",
+   "name": "Happy Valley",
+   "poster": "https://image.tmdb.org/t/p/w342/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt8714904",
+   "type": "series",
+   "name": "Narcos: Mexico",
+   "poster": "https://image.tmdb.org/t/p/w342/aXwMx8OvRFMfI1RmkbJm6Bq1jVg.jpg",
+   "releaseInfo": "2018"
+  },
+  {
+   "id": "tt2049116",
+   "type": "series",
+   "name": "Gomorrah",
+   "poster": "https://image.tmdb.org/t/p/w342/cXsagSyQQki9vTbV3TTxRCGIIlQ.jpg",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt0773262",
+   "type": "series",
+   "name": "Dexter",
+   "poster": "https://image.tmdb.org/t/p/w342/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+   "releaseInfo": "2006"
+  },
+  {
+   "id": "tt6077448",
+   "type": "series",
+   "name": "Sacred Games",
+   "poster": "https://image.tmdb.org/t/p/w342/uEbNtFbK4At9WBDGap23lt1qO9n.jpg",
+   "releaseInfo": "2018"
+  },
+  {
+   "id": "tt1474684",
+   "type": "series",
+   "name": "Luther",
+   "poster": "https://image.tmdb.org/t/p/w342/hDxOMX8zzH1FiqKWVBzNaYGBkle.jpg",
+   "releaseInfo": "2010"
+  },
+  {
+   "id": "tt2401256",
+   "type": "series",
+   "name": "The Night Of",
+   "poster": "https://image.tmdb.org/t/p/w342/q13XJHdnsmxQL9rXRcnNDrZGHjO.jpg",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt10155688",
+   "type": "series",
+   "name": "Mare of Easttown",
+   "poster": "https://image.tmdb.org/t/p/w342/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt7661390",
+   "type": "series",
+   "name": "Gangs of London",
+   "poster": "https://image.tmdb.org/t/p/w342/fVgwa6wGw9ddGM5O7mqrrwB6gHK.jpg",
+   "releaseInfo": "2020"
+  }
+ ]
+}

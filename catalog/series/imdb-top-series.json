@@ -1,0 +1,144 @@
+{
+ "metas": [
+  {
+   "id": "tt0903747",
+   "type": "series",
+   "name": "Breaking Bad",
+   "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+   "releaseInfo": "2008"
+  },
+  {
+   "id": "tt5491994",
+   "type": "series",
+   "name": "Planet Earth II",
+   "poster": "https://image.tmdb.org/t/p/w342/5maYKYzWpE68ycxGh1luu4P2LOS.jpg",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt0795176",
+   "type": "series",
+   "name": "Planet Earth",
+   "poster": "https://image.tmdb.org/t/p/w342/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
+   "releaseInfo": "2006"
+  },
+  {
+   "id": "tt0185906",
+   "type": "series",
+   "name": "Band of Brothers",
+   "poster": "https://image.tmdb.org/t/p/w342/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
+   "releaseInfo": "2001"
+  },
+  {
+   "id": "tt7366338",
+   "type": "series",
+   "name": "Chernobyl",
+   "poster": "https://image.tmdb.org/t/p/w342/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+   "releaseInfo": "2019"
+  },
+  {
+   "id": "tt0306414",
+   "type": "series",
+   "name": "The Wire",
+   "poster": "https://image.tmdb.org/t/p/w342/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
+   "releaseInfo": "2002"
+  },
+  {
+   "id": "tt0417299",
+   "type": "series",
+   "name": "Avatar: The Last Airbender",
+   "poster": "https://image.tmdb.org/t/p/w342/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+   "releaseInfo": "2005"
+  },
+  {
+   "id": "tt6769208",
+   "type": "series",
+   "name": "Blue Planet II",
+   "poster": "https://image.tmdb.org/t/p/w342/j1NsoYYDYHnPkRr7Enqr8tlexgO.jpg",
+   "releaseInfo": "2017"
+  },
+  {
+   "id": "tt0141842",
+   "type": "series",
+   "name": "The Sopranos",
+   "poster": "https://image.tmdb.org/t/p/w342/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
+   "releaseInfo": "1999"
+  },
+  {
+   "id": "tt2395695",
+   "type": "series",
+   "name": "Cosmos",
+   "poster": "https://image.tmdb.org/t/p/w342/5o07ps0QZ0bNoRYxTn9cPdRWlUu.jpg",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt0081846",
+   "type": "series",
+   "name": "Cosmos: A Personal Voyage",
+   "poster": "https://image.tmdb.org/t/p/w342/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
+   "releaseInfo": "1980"
+  },
+  {
+   "id": "tt9253866",
+   "type": "series",
+   "name": "Our Planet",
+   "poster": "https://image.tmdb.org/t/p/w342/wRSnArnQBmeUYb5GWDU595bGsBr.jpg",
+   "releaseInfo": "2019"
+  },
+  {
+   "id": "tt0944947",
+   "type": "series",
+   "name": "Game of Thrones",
+   "poster": "https://image.tmdb.org/t/p/w342/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+   "releaseInfo": "2011"
+  },
+  {
+   "id": "tt0071075",
+   "type": "series",
+   "name": "The World at War",
+   "poster": "https://image.tmdb.org/t/p/w342/bWdwEYQQEsz9HuXy5m95z95BYQM.jpg",
+   "releaseInfo": "1973"
+  },
+  {
+   "id": "tt7678620",
+   "type": "series",
+   "name": "Bluey",
+   "poster": "https://image.tmdb.org/t/p/w342/9p4pNoGcuyCfHcGWKNrTopqMWtq.jpg",
+   "releaseInfo": "2018"
+  },
+  {
+   "id": "tt1355642",
+   "type": "series",
+   "name": "Fullmetal Alchemist: Brotherhood",
+   "poster": "https://image.tmdb.org/t/p/w342/5ZFUEOULaVml7pQuXxhpR2SmVUw.jpg",
+   "releaseInfo": "2009"
+  },
+  {
+   "id": "tt2861424",
+   "type": "series",
+   "name": "Rick and Morty",
+   "poster": "https://image.tmdb.org/t/p/w342/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
+   "releaseInfo": "2013"
+  },
+  {
+   "id": "tt1533395",
+   "type": "series",
+   "name": "Life",
+   "poster": "https://image.tmdb.org/t/p/w342/9dVHGMYfI6T6p07UHfYVUk1Wzit.jpg",
+   "releaseInfo": "2009"
+  },
+  {
+   "id": "tt8420184",
+   "type": "series",
+   "name": "The Last Dance",
+   "poster": "https://image.tmdb.org/t/p/w342/oVf4xGGbDtwVHiKn8uTuSriY7PH.jpg",
+   "releaseInfo": "2020"
+  },
+  {
+   "id": "tt2560140",
+   "type": "series",
+   "name": "Attack on Titan",
+   "poster": "https://image.tmdb.org/t/p/w342/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
+   "releaseInfo": "2013"
+  }
+ ]
+}

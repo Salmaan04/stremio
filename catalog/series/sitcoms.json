@@ -1,0 +1,144 @@
+{
+ "metas": [
+  {
+   "id": "tt0386676",
+   "type": "series",
+   "name": "The Office",
+   "poster": "https://image.tmdb.org/t/p/w342/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
+   "releaseInfo": "2005"
+  },
+  {
+   "id": "tt0108778",
+   "type": "series",
+   "name": "Friends",
+   "poster": "https://image.tmdb.org/t/p/w342/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+   "releaseInfo": "1994"
+  },
+  {
+   "id": "tt2467372",
+   "type": "series",
+   "name": "Brooklyn Nine-Nine",
+   "poster": "https://image.tmdb.org/t/p/w342/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
+   "releaseInfo": "2013"
+  },
+  {
+   "id": "tt1266020",
+   "type": "series",
+   "name": "Parks and Recreation",
+   "poster": "https://image.tmdb.org/t/p/w342/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg",
+   "releaseInfo": "2009"
+  },
+  {
+   "id": "tt0098904",
+   "type": "series",
+   "name": "Seinfeld",
+   "poster": "https://image.tmdb.org/t/p/w342/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+   "releaseInfo": "1989"
+  },
+  {
+   "id": "tt0460649",
+   "type": "series",
+   "name": "How I Met Your Mother",
+   "poster": "https://image.tmdb.org/t/p/w342/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+   "releaseInfo": "2005"
+  },
+  {
+   "id": "tt1442437",
+   "type": "series",
+   "name": "Modern Family",
+   "poster": "https://image.tmdb.org/t/p/w342/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
+   "releaseInfo": "2009"
+  },
+  {
+   "id": "tt0898266",
+   "type": "series",
+   "name": "The Big Bang Theory",
+   "poster": "https://image.tmdb.org/t/p/w342/euKFiO5M125rpngFRBbSW83beeI.jpg",
+   "releaseInfo": "2007"
+  },
+  {
+   "id": "tt0367279",
+   "type": "series",
+   "name": "Arrested Development",
+   "poster": "https://image.tmdb.org/t/p/w342/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg",
+   "releaseInfo": "2003"
+  },
+  {
+   "id": "tt0472954",
+   "type": "series",
+   "name": "It's Always Sunny in Philadelphia",
+   "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
+   "releaseInfo": "2005"
+  },
+  {
+   "id": "tt1439629",
+   "type": "series",
+   "name": "Community",
+   "poster": "https://image.tmdb.org/t/p/w342/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
+   "releaseInfo": "2009"
+  },
+  {
+   "id": "tt3526078",
+   "type": "series",
+   "name": "Schitt's Creek",
+   "poster": "https://image.tmdb.org/t/p/w342/iRfSzrPS5VYWQv7KVSEg2BZZL6C.jpg",
+   "releaseInfo": "2015"
+  },
+  {
+   "id": "tt1220617",
+   "type": "series",
+   "name": "The Inbetweeners",
+   "poster": "https://image.tmdb.org/t/p/w342/qNmcaXDndOkY6v9QiJjnxQD09GJ.jpg",
+   "releaseInfo": "2008"
+  },
+  {
+   "id": "tt0387764",
+   "type": "series",
+   "name": "Peep Show",
+   "poster": "https://image.tmdb.org/t/p/w342/6rdoQ0cTjsEQLIwEjhBV8U98oUm.jpg",
+   "releaseInfo": "2003"
+  },
+  {
+   "id": "tt0081912",
+   "type": "series",
+   "name": "Only Fools and Horses",
+   "poster": "https://image.tmdb.org/t/p/w342/8QznQBwr4aqPIQTiymL7obM3qOK.jpg",
+   "releaseInfo": "1981"
+  },
+  {
+   "id": "tt0281491",
+   "type": "series",
+   "name": "Still Game",
+   "poster": "https://image.tmdb.org/t/p/w342/b5O5zTFlaiwXb8FrqqTA0sihJPO.jpg",
+   "releaseInfo": "2002"
+  },
+  {
+   "id": "tt0072500",
+   "type": "series",
+   "name": "Fawlty Towers",
+   "poster": "https://image.tmdb.org/t/p/w342/tvTYIjujN87dcKAmSLqcvAahykH.jpg",
+   "releaseInfo": "1975"
+  },
+  {
+   "id": "tt10986410",
+   "type": "series",
+   "name": "Ted Lasso",
+   "poster": "https://image.tmdb.org/t/p/w342/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
+   "releaseInfo": "2020"
+  },
+  {
+   "id": "tt7908628",
+   "type": "series",
+   "name": "What We Do in the Shadows",
+   "poster": "https://image.tmdb.org/t/p/w342/wa3ZQE9kLnqwN3vQ0NNjg1NPsCa.jpg",
+   "releaseInfo": "2019"
+  },
+  {
+   "id": "tt14218830",
+   "type": "series",
+   "name": "Abbott Elementary",
+   "poster": "https://image.tmdb.org/t/p/w342/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
+   "releaseInfo": "2021"
+  }
+ ]
+}

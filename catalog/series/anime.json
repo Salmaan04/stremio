@@ -1,0 +1,144 @@
+{
+ "metas": [
+  {
+   "id": "tt0988824",
+   "type": "series",
+   "name": "Naruto Shipp\u016bden",
+   "poster": "https://image.tmdb.org/t/p/w342/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
+   "releaseInfo": "2007"
+  },
+  {
+   "id": "tt2560140",
+   "type": "series",
+   "name": "Attack on Titan",
+   "poster": "https://image.tmdb.org/t/p/w342/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
+   "releaseInfo": "2013"
+  },
+  {
+   "id": "tt9335498",
+   "type": "series",
+   "name": "Demon Slayer: Kimetsu no Yaiba",
+   "poster": "https://image.tmdb.org/t/p/w342/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+   "releaseInfo": "2019"
+  },
+  {
+   "id": "tt0409591",
+   "type": "series",
+   "name": "Naruto",
+   "poster": "https://image.tmdb.org/t/p/w342/xppeysfvDKVx775MFuH8Z9BlpMk.jpg",
+   "releaseInfo": "2002"
+  },
+  {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://image.tmdb.org/t/p/w342/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+   "releaseInfo": "1999"
+  },
+  {
+   "id": "tt5626028",
+   "type": "series",
+   "name": "My Hero Academia",
+   "poster": "https://image.tmdb.org/t/p/w342/phuYuzqWW9ru8EA3HVjE9W2Rr3M.jpg",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt4644488",
+   "type": "series",
+   "name": "Dragon Ball Super",
+   "poster": "https://image.tmdb.org/t/p/w342/qEUrbXJ2qt4Rg84Btlx4STOhgte.jpg",
+   "releaseInfo": "2015"
+  },
+  {
+   "id": "tt0877057",
+   "type": "series",
+   "name": "Death Note",
+   "poster": "https://image.tmdb.org/t/p/w342/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
+   "releaseInfo": "2006"
+  },
+  {
+   "id": "tt3909224",
+   "type": "series",
+   "name": "The Seven Deadly Sins",
+   "poster": "https://image.tmdb.org/t/p/w342/gxTojpKEOtue85EEFlozwRbDXwJ.jpg",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt0121220",
+   "type": "series",
+   "name": "Dragon Ball Z",
+   "poster": "https://image.tmdb.org/t/p/w342/tusvRAKTvKseubkfepvYkNHx5xH.jpg",
+   "releaseInfo": "1989"
+  },
+  {
+   "id": "tt12343534",
+   "type": "series",
+   "name": "JUJUTSU KAISEN",
+   "poster": "https://image.tmdb.org/t/p/w342/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
+   "releaseInfo": "2020"
+  },
+  {
+   "id": "tt4508902",
+   "type": "series",
+   "name": "One-Punch Man",
+   "poster": "https://image.tmdb.org/t/p/w342/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg",
+   "releaseInfo": "2015"
+  },
+  {
+   "id": "tt0088509",
+   "type": "series",
+   "name": "Dragon Ball",
+   "poster": "https://image.tmdb.org/t/p/w342/onCLyCOgszTIyyVs2XKYSkKPOPG.jpg",
+   "releaseInfo": "1986"
+  },
+  {
+   "id": "tt8433216",
+   "type": "series",
+   "name": "Super Dragon Ball Heroes",
+   "poster": "https://image.tmdb.org/t/p/w342/8jq6xv5c1WK7KAPOXCsodm8eUxp.jpg",
+   "releaseInfo": "2018"
+  },
+  {
+   "id": "tt1355642",
+   "type": "series",
+   "name": "Fullmetal Alchemist: Brotherhood",
+   "poster": "https://image.tmdb.org/t/p/w342/5ZFUEOULaVml7pQuXxhpR2SmVUw.jpg",
+   "releaseInfo": "2009"
+  },
+  {
+   "id": "tt3741634",
+   "type": "series",
+   "name": "Tokyo Ghoul",
+   "poster": "https://image.tmdb.org/t/p/w342/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt6342474",
+   "type": "series",
+   "name": "Boruto: Naruto Next Generations",
+   "poster": "https://image.tmdb.org/t/p/w342/e0B6i48kxdRkMcK4tR4YNfXGWOc.jpg",
+   "releaseInfo": "2017"
+  },
+  {
+   "id": "tt13616990",
+   "type": "series",
+   "name": "Chainsaw Man",
+   "poster": "https://image.tmdb.org/t/p/w342/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt13706018",
+   "type": "series",
+   "name": "SPY x FAMILY",
+   "poster": "https://image.tmdb.org/t/p/w342/7NAvPYPAu7MeHwP8E9sn81PqsRh.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt0434665",
+   "type": "series",
+   "name": "Bleach",
+   "poster": "https://image.tmdb.org/t/p/w342/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
+   "releaseInfo": "2004"
+  }
+ ]
+}

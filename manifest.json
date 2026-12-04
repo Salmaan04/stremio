@@ -1,0 +1,68 @@
+{
+  "id": "com.salmaan.catalog",
+  "version": "2.0.0",
+  "name": "Salmaan's Catalog",
+  "description": "Custom rows. Data from TMDB (not endorsed or certified by TMDB).",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "trending",
+      "name": "Trending"
+    },
+    {
+      "type": "movie",
+      "id": "popular",
+      "name": "Popular"
+    },
+    {
+      "type": "movie",
+      "id": "recommended",
+      "name": "Recommended"
+    },
+    {
+      "type": "series",
+      "id": "binge",
+      "name": "Binge Watch"
+    },
+    {
+      "type": "movie",
+      "id": "imdb-top-movies",
+      "name": "IMDb Top Rated"
+    },
+    {
+      "type": "series",
+      "id": "imdb-top-series",
+      "name": "IMDb Top Rated"
+    },
+    {
+      "type": "series",
+      "id": "crime",
+      "name": "Crime"
+    },
+    {
+      "type": "series",
+      "id": "sitcoms",
+      "name": "Sitcoms"
+    },
+    {
+      "type": "movie",
+      "id": "bollywood",
+      "name": "Bollywood"
+    },
+    {
+      "type": "series",
+      "id": "anime",
+      "name": "Anime"
+    }
+  ]
+}

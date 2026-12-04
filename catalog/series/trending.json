@@ -1,0 +1,144 @@
+{
+ "metas": [
+  {
+   "id": "tt18224594",
+   "type": "series",
+   "name": "Blade Runner 2099",
+   "poster": "https://image.tmdb.org/t/p/w342/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37433759",
+   "type": "series",
+   "name": "Trinity",
+   "poster": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Resurrection",
+   "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt36475261",
+   "type": "series",
+   "name": "Pride and Prejudice",
+   "poster": "https://image.tmdb.org/t/p/w342/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt7631058",
+   "type": "series",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://image.tmdb.org/t/p/w342/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt14379784",
+   "type": "series",
+   "name": "The Devil's Hour",
+   "poster": "https://image.tmdb.org/t/p/w342/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt15203646",
+   "type": "series",
+   "name": "Bad Monkey",
+   "poster": "https://image.tmdb.org/t/p/w342/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt43613803",
+   "type": "series",
+   "name": "Fool Night",
+   "poster": "https://image.tmdb.org/t/p/w342/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://image.tmdb.org/t/p/w342/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+   "releaseInfo": "1999"
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt23112594",
+   "type": "series",
+   "name": "VisionQuest",
+   "poster": "https://image.tmdb.org/t/p/w342/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt0121955",
+   "type": "series",
+   "name": "South Park",
+   "poster": "https://image.tmdb.org/t/p/w342/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+   "releaseInfo": "1997"
+  },
+  {
+   "id": "tt13918446",
+   "type": "series",
+   "name": "Harry Potter",
+   "poster": "https://image.tmdb.org/t/p/w342/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt31038430",
+   "type": "series",
+   "name": "The Hunting Wives",
+   "poster": "https://image.tmdb.org/t/p/w342/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt11041332",
+   "type": "series",
+   "name": "Yellowjackets",
+   "poster": "https://image.tmdb.org/t/p/w342/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt2359704",
+   "type": "series",
+   "name": "JoJo's Bizarre Adventure",
+   "poster": "https://image.tmdb.org/t/p/w342/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
+   "releaseInfo": "2012"
+  }
+ ]
+}

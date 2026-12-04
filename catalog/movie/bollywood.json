@@ -1,0 +1,144 @@
+{
+ "metas": [
+  {
+   "id": "tt0112870",
+   "type": "movie",
+   "name": "Dilwale Dulhania Le Jayenge",
+   "poster": "https://image.tmdb.org/t/p/w342/lfRkUr7DYdHldAqi3PwdQGBRBPM.jpg",
+   "releaseInfo": "1995"
+  },
+  {
+   "id": "tt1187043",
+   "type": "movie",
+   "name": "3 Idiots",
+   "poster": "https://image.tmdb.org/t/p/w342/66A9MqXOyVFCssoloscw79z8Tew.jpg",
+   "releaseInfo": "2009"
+  },
+  {
+   "id": "tt1188996",
+   "type": "movie",
+   "name": "My Name Is Khan",
+   "poster": "https://image.tmdb.org/t/p/w342/5Y36lCiNyyV71mjq6LavgiggbhT.jpg",
+   "releaseInfo": "2010"
+  },
+  {
+   "id": "tt0986264",
+   "type": "movie",
+   "name": "Like Stars on Earth",
+   "poster": "https://image.tmdb.org/t/p/w342/puHRt6Raovm5ujGCdwLWvRv4NHU.jpg",
+   "releaseInfo": "2007"
+  },
+  {
+   "id": "tt5074352",
+   "type": "movie",
+   "name": "Dangal",
+   "poster": "https://image.tmdb.org/t/p/w342/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt2338151",
+   "type": "movie",
+   "name": "PK",
+   "poster": "https://image.tmdb.org/t/p/w342/z2x2Y4tncefsIU7h82gmUM5vnBJ.jpg",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt2350496",
+   "type": "movie",
+   "name": "The Lunchbox",
+   "poster": "https://image.tmdb.org/t/p/w342/jSOiz1h97i3qwjZJXY8SeLvjPsl.jpg",
+   "releaseInfo": "2013"
+  },
+  {
+   "id": "tt0169102",
+   "type": "movie",
+   "name": "Lagaan: Once Upon a Time in India",
+   "poster": "https://image.tmdb.org/t/p/w342/yNX9lFRAFeNLNRIXdqZK9gYrYKa.jpg",
+   "releaseInfo": "2001"
+  },
+  {
+   "id": "tt8108198",
+   "type": "movie",
+   "name": "Andhadhun",
+   "poster": "https://image.tmdb.org/t/p/w342/cAtK4YBeVxObK9mZqQfNaVWAFAM.jpg",
+   "releaseInfo": "2018"
+  },
+  {
+   "id": "tt0248126",
+   "type": "movie",
+   "name": "Kabhi Khushi Kabhie Gham",
+   "poster": "https://image.tmdb.org/t/p/w342/eJrD94E1msYEa0DygvkvdEKpChm.jpg",
+   "releaseInfo": "2001"
+  },
+  {
+   "id": "tt3863552",
+   "type": "movie",
+   "name": "Bajrangi Bhaijaan",
+   "poster": "https://image.tmdb.org/t/p/w342/vhlliI7HZZlWfo5d6CiyfBAGLrW.jpg",
+   "releaseInfo": "2015"
+  },
+  {
+   "id": "tt28259207",
+   "type": "movie",
+   "name": "KILL",
+   "poster": "https://image.tmdb.org/t/p/w342/m2zXTuNPkywdYLyWlVyJZW2QOJH.jpg",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt0405508",
+   "type": "movie",
+   "name": "Rang De Basanti",
+   "poster": "https://image.tmdb.org/t/p/w342/f1bF8CHzEu621bPSIg6XiUNAabh.jpg",
+   "releaseInfo": "2006"
+  },
+  {
+   "id": "tt4430212",
+   "type": "movie",
+   "name": "Drishyam",
+   "poster": "https://image.tmdb.org/t/p/w342/gIClWRv5OSe8rl5Koi0AeUcCZ9Z.jpg",
+   "releaseInfo": "2015"
+  },
+  {
+   "id": "tt8291224",
+   "type": "movie",
+   "name": "Uri: The Surgical Strike",
+   "poster": "https://image.tmdb.org/t/p/w342/yNySAgpAnWmPpYinim9E0tUzJWG.jpg",
+   "releaseInfo": "2019"
+  },
+  {
+   "id": "tt1166100",
+   "type": "movie",
+   "name": "Ghajini",
+   "poster": "https://image.tmdb.org/t/p/w342/vBhm6UIfelgHzTNxecQFwzromYS.jpg",
+   "releaseInfo": "2008"
+  },
+  {
+   "id": "tt1954470",
+   "type": "movie",
+   "name": "Gangs of Wasseypur - Part 1",
+   "poster": "https://image.tmdb.org/t/p/w342/xAy208Znkingmfnb5ZbULwLyIwW.jpg",
+   "releaseInfo": "2012"
+  },
+  {
+   "id": "tt0347304",
+   "type": "movie",
+   "name": "Kal Ho Naa Ho",
+   "poster": "https://image.tmdb.org/t/p/w342/zhMI6I0kSLnewTMwE0A8Tz3Cj2f.jpg",
+   "releaseInfo": "2003"
+  },
+  {
+   "id": "tt0172684",
+   "type": "movie",
+   "name": "Kuch Kuch Hota Hai",
+   "poster": "https://image.tmdb.org/t/p/w342/5FmtHHDGPofW5Zjns1EM1D8503c.jpg",
+   "releaseInfo": "1998"
+  },
+  {
+   "id": "tt0347473",
+   "type": "movie",
+   "name": "Main Hoon Na",
+   "poster": "https://image.tmdb.org/t/p/w342/e14wdurP8vKrajKWZO3fmC1sITq.jpg",
+   "releaseInfo": "2004"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "metas": [
+  {
+   "id": "tt7366338",
+   "type": "series",
+   "name": "Chernobyl",
+   "poster": "https://image.tmdb.org/t/p/w342/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+   "releaseInfo": "2019"
+  },
+  {
+   "id": "tt11280740",
+   "type": "series",
+   "name": "Severance",
+   "poster": "https://image.tmdb.org/t/p/w342/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt4574334",
+   "type": "series",
+   "name": "Stranger Things",
+   "poster": "https://image.tmdb.org/t/p/w342/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt10919420",
+   "type": "series",
+   "name": "Squid Game",
+   "poster": "https://image.tmdb.org/t/p/w342/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt5753856",
+   "type": "series",
+   "name": "Dark",
+   "poster": "https://image.tmdb.org/t/p/w342/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
+   "releaseInfo": "2017"
+  },
+  {
+   "id": "tt10048342",
+   "type": "series",
+   "name": "The Queen's Gambit",
+   "poster": "https://image.tmdb.org/t/p/w342/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg",
+   "releaseInfo": "2020"
+  },
+  {
+   "id": "tt6468322",
+   "type": "series",
+   "name": "Money Heist",
+   "poster": "https://image.tmdb.org/t/p/w342/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg",
+   "releaseInfo": "2017"
+  },
+  {
+   "id": "tt5290382",
+   "type": "series",
+   "name": "MINDHUNTER",
+   "poster": "https://image.tmdb.org/t/p/w342/fbKE87mojpIETWepSbD5Qt741fp.jpg",
+   "releaseInfo": "2017"
+  },
+  {
+   "id": "tt2085059",
+   "type": "series",
+   "name": "Black Mirror",
+   "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
+   "releaseInfo": "2011"
+  },
+  {
+   "id": "tt14452776",
+   "type": "series",
+   "name": "The Bear",
+   "poster": "https://image.tmdb.org/t/p/w342/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt2788316",
+   "type": "series",
+   "name": "Sh\u014dgun",
+   "poster": "https://image.tmdb.org/t/p/w342/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt3581920",
+   "type": "series",
+   "name": "The Last of Us",
+   "poster": "https://image.tmdb.org/t/p/w342/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt11126994",
+   "type": "series",
+   "name": "Arcane",
+   "poster": "https://image.tmdb.org/t/p/w342/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt31806037",
+   "type": "series",
+   "name": "Adolescence",
+   "poster": "https://image.tmdb.org/t/p/w342/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt13649112",
+   "type": "series",
+   "name": "Baby Reindeer",
+   "poster": "https://image.tmdb.org/t/p/w342/tN9OcbkAOPwHSr1sgMornZtQZBx.jpg",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt5687612",
+   "type": "series",
+   "name": "Fleabag",
+   "poster": "https://image.tmdb.org/t/p/w342/vFn0nLPcIggPH5LTWWaJ2hcsGlc.jpg",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt9059760",
+   "type": "series",
+   "name": "Normal People",
+   "poster": "https://image.tmdb.org/t/p/w342/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg",
+   "releaseInfo": "2020"
+  },
+  {
+   "id": "tt1475582",
+   "type": "series",
+   "name": "Sherlock",
+   "poster": "https://image.tmdb.org/t/p/w342/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+   "releaseInfo": "2010"
+  },
+  {
+   "id": "tt5071412",
+   "type": "series",
+   "name": "Ozark",
+   "poster": "https://image.tmdb.org/t/p/w342/pCGyPVrI9Fzw6rE1Pvi4BIXF6ET.jpg",
+   "releaseInfo": "2017"
+  },
+  {
+   "id": "tt1190634",
+   "type": "series",
+   "name": "The Boys",
+   "poster": "https://image.tmdb.org/t/p/w342/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+   "releaseInfo": "2019"
+  }
+ ]
+}
