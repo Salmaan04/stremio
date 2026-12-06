@@ -15,11 +15,18 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt33043892",
+   "id": "tt7631058",
    "type": "series",
-   "name": "Dexter: Resurrection",
-   "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-   "releaseInfo": "2025"
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt36475261",
+   "type": "series",
+   "name": "Pride and Prejudice",
+   "poster": "https://image.tmdb.org/t/p/w342/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt8014982",
@@ -29,24 +36,24 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt7631058",
+   "id": "tt33043892",
    "type": "series",
-   "name": "The Lord of the Rings: The Rings of Power",
-   "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-   "releaseInfo": "2022"
+   "name": "Dexter: Resurrection",
+   "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+   "releaseInfo": "2025"
   },
   {
-   "id": "tt39201866",
+   "id": "tt41939482",
    "type": "series",
-   "name": "100 Days of Deception",
-   "poster": "https://image.tmdb.org/t/p/w342/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
+   "name": "Sacred Jewel",
+   "poster": "https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt36475261",
+   "id": "tt32375763",
    "type": "series",
-   "name": "Pride and Prejudice",
-   "poster": "https://image.tmdb.org/t/p/w342/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+   "name": "12 12 12",
+   "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -57,6 +64,20 @@
    "releaseInfo": "2024"
   },
   {
+   "id": "tt16358384",
+   "type": "series",
+   "name": "Tulsa King",
+   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt14379784",
+   "type": "series",
+   "name": "The Devil's Hour",
+   "poster": "https://image.tmdb.org/t/p/w342/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+   "releaseInfo": "2022"
+  },
+  {
    "id": "tt43613803",
    "type": "series",
    "name": "Fool Night",
@@ -64,10 +85,17 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt13918446",
+   "id": "tt23112594",
    "type": "series",
-   "name": "Harry Potter",
-   "poster": "https://image.tmdb.org/t/p/w342/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+   "name": "VisionQuest",
+   "poster": "https://image.tmdb.org/t/p/w342/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt47963072",
+   "type": "series",
+   "name": "Gift",
+   "poster": "https://image.tmdb.org/t/p/w342/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -78,24 +106,17 @@
    "releaseInfo": "2023"
   },
   {
-   "id": "tt36596607",
+   "id": "tt31510819",
    "type": "series",
-   "name": "The Melody of Love",
-   "poster": "https://image.tmdb.org/t/p/w342/1JBzT0e6BJ4DzH4AcvvZelm6bSi.jpg",
-   "releaseInfo": "2026"
+   "name": "MobLand",
+   "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+   "releaseInfo": "2025"
   },
   {
-   "id": "tt16358384",
+   "id": "tt13918446",
    "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-   "releaseInfo": "2022"
-  },
-  {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://image.tmdb.org/t/p/w342/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+   "name": "Harry Potter",
+   "poster": "https://image.tmdb.org/t/p/w342/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -106,39 +127,11 @@
    "releaseInfo": "1999"
   },
   {
-   "id": "tt0182576",
+   "id": "tt26598805",
    "type": "series",
-   "name": "Family Guy",
-   "poster": "https://image.tmdb.org/t/p/w342/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
-   "releaseInfo": "1999"
-  },
-  {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "name": "Nocturne",
+   "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
    "releaseInfo": "2026"
-  },
-  {
-   "id": "tt14379784",
-   "type": "series",
-   "name": "The Devil's Hour",
-   "poster": "https://image.tmdb.org/t/p/w342/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
-   "releaseInfo": "2022"
-  },
-  {
-   "id": "tt31510819",
-   "type": "series",
-   "name": "MobLand",
-   "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt31038430",
-   "type": "series",
-   "name": "The Hunting Wives",
-   "poster": "https://image.tmdb.org/t/p/w342/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
-   "releaseInfo": "2025"
   }
  ]
 }
