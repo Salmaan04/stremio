@@ -4,21 +4,28 @@
    "id": "tt5332206",
    "type": "series",
    "name": "Signal",
-   "poster": "https://image.tmdb.org/t/p/w342/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/dE7Jl562E1BZoiLmr21IUwtAn16.jpg",
    "releaseInfo": "2016"
-  },
-  {
-   "id": "tt41939482",
-   "type": "series",
-   "name": "Sacred Jewel",
-   "poster": "https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-   "releaseInfo": "2026"
   },
   {
    "id": "tt37433759",
    "type": "series",
    "name": "Trinity",
    "poster": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt41939482",
+   "type": "series",
+   "name": "Sacred Jewel",
+   "poster": "https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -29,11 +36,32 @@
    "releaseInfo": "2026"
   },
   {
+   "id": "tt36475261",
+   "type": "series",
+   "name": "Pride and Prejudice",
+   "poster": "https://image.tmdb.org/t/p/w342/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt33043892",
    "type": "series",
    "name": "Dexter: Resurrection",
    "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
    "releaseInfo": "2025"
+  },
+  {
+   "id": "tt4276618",
+   "type": "series",
+   "name": "Strike",
+   "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+   "releaseInfo": "2017"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://image.tmdb.org/t/p/w342/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt7631058",
@@ -43,10 +71,17 @@
    "releaseInfo": "2022"
   },
   {
-   "id": "tt36475261",
+   "id": "tt23112594",
    "type": "series",
-   "name": "Pride and Prejudice",
-   "poster": "https://image.tmdb.org/t/p/w342/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+   "name": "VisionQuest",
+   "poster": "https://image.tmdb.org/t/p/w342/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt47963072",
+   "type": "series",
+   "name": "Gift",
+   "poster": "https://image.tmdb.org/t/p/w342/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -57,25 +92,11 @@
    "releaseInfo": "2022"
   },
   {
-   "id": "tt8014982",
+   "id": "tt0388629",
    "type": "series",
-   "name": "The Body",
-   "poster": "https://image.tmdb.org/t/p/w342/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt5622316",
-   "type": "series",
-   "name": "The Chosen",
-   "poster": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-   "releaseInfo": "2019"
-  },
-  {
-   "id": "tt36849871",
-   "type": "series",
-   "name": "Marshals",
-   "poster": "https://image.tmdb.org/t/p/w342/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
-   "releaseInfo": "2026"
+   "name": "One Piece",
+   "poster": "https://image.tmdb.org/t/p/w342/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+   "releaseInfo": "1999"
   },
   {
    "id": "tt31510819",
@@ -85,25 +106,11 @@
    "releaseInfo": "2025"
   },
   {
-   "id": "tt4406178",
+   "id": "tt15203646",
    "type": "series",
-   "name": "The Gilded Age",
-   "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-   "releaseInfo": "2022"
-  },
-  {
-   "id": "tt13918446",
-   "type": "series",
-   "name": "Harry Potter",
-   "poster": "https://image.tmdb.org/t/p/w342/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-   "releaseInfo": "2022"
+   "name": "Bad Monkey",
+   "poster": "https://image.tmdb.org/t/p/w342/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+   "releaseInfo": "2024"
   },
   {
    "id": "tt43613803",
@@ -113,32 +120,18 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt15203646",
+   "id": "tt12324366",
    "type": "series",
-   "name": "Bad Monkey",
-   "poster": "https://image.tmdb.org/t/p/w342/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-   "releaseInfo": "2024"
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+   "releaseInfo": "2023"
   },
   {
-   "id": "tt47963072",
+   "id": "tt16358384",
    "type": "series",
-   "name": "Gift",
-   "poster": "https://image.tmdb.org/t/p/w342/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt0434665",
-   "type": "series",
-   "name": "Bleach",
-   "poster": "https://image.tmdb.org/t/p/w342/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
-   "releaseInfo": "2004"
-  },
-  {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://image.tmdb.org/t/p/w342/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-   "releaseInfo": "2026"
+   "name": "Tulsa King",
+   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+   "releaseInfo": "2022"
   }
  ]
 }
