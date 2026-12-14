@@ -1,13 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt33764258",
-   "type": "movie",
-   "name": "The Odyssey",
-   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "tt34890576",
    "type": "movie",
    "name": "Clayface",
@@ -15,10 +8,24 @@
    "releaseInfo": "2026"
   },
   {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt22084616",
    "type": "movie",
    "name": "Spider-Man: Brand New Day",
    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Bad Day",
+   "poster": "https://image.tmdb.org/t/p/w342/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -36,11 +43,11 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt16995302",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "The Man with the Bag",
-   "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-   "releaseInfo": "2026"
+   "name": "Home Alone",
+   "poster": "https://image.tmdb.org/t/p/w342/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+   "releaseInfo": "1990"
   },
   {
    "id": "tt2056785",
@@ -50,11 +57,18 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt0099785",
+   "id": "tt16995302",
    "type": "movie",
-   "name": "Home Alone",
-   "poster": "https://image.tmdb.org/t/p/w342/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-   "releaseInfo": "1990"
+   "name": "The Man with the Bag",
+   "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "Proxies",
+   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt15239678",
@@ -64,6 +78,13 @@
    "releaseInfo": "2024"
   },
   {
+   "id": "tt13186306",
+   "type": "movie",
+   "name": "War of the Worlds",
+   "poster": "https://image.tmdb.org/t/p/w342/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+   "releaseInfo": "2025"
+  },
+  {
    "id": "tt45368240",
    "type": "movie",
    "name": "You Can See Everything",
@@ -71,11 +92,18 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt13186306",
+   "id": "tt1160419",
    "type": "movie",
-   "name": "War of the Worlds",
-   "poster": "https://image.tmdb.org/t/p/w342/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-   "releaseInfo": "2025"
+   "name": "Dune",
+   "poster": "https://image.tmdb.org/t/p/w342/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt27419420",
@@ -85,11 +113,11 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt1160419",
+   "id": "tt15398776",
    "type": "movie",
-   "name": "Dune",
-   "poster": "https://image.tmdb.org/t/p/w342/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-   "releaseInfo": "2021"
+   "name": "Oppenheimer",
+   "poster": "https://image.tmdb.org/t/p/w342/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+   "releaseInfo": "2023"
   },
   {
    "id": "tt12042730",
@@ -104,34 +132,6 @@
    "name": "Interstellar",
    "poster": "https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
    "releaseInfo": "2014"
-  },
-  {
-   "id": "tt35538033",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt15398776",
-   "type": "movie",
-   "name": "Oppenheimer",
-   "poster": "https://image.tmdb.org/t/p/w342/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
-   "releaseInfo": "2023"
-  },
-  {
-   "id": "tt28535715",
-   "type": "movie",
-   "name": "Whalefall",
-   "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt27369017",
-   "type": "movie",
-   "name": "Hope",
-   "poster": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-   "releaseInfo": "2026"
   },
   {
    "id": "tt7526136",
