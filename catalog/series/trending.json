@@ -1,31 +1,17 @@
 {
  "metas": [
   {
+   "id": "tt47723123",
+   "type": "series",
+   "name": "Eshref Tek",
+   "poster": "https://image.tmdb.org/t/p/w342/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt35685457",
    "type": "series",
    "name": "Tantara",
    "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt11691774",
-   "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-   "releaseInfo": "2021"
-  },
-  {
-   "id": "tt33043892",
-   "type": "series",
-   "name": "Dexter: Resurrection",
-   "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt47723123",
-   "type": "series",
-   "name": "Esref Tek",
-   "poster": "https://image.tmdb.org/t/p/w342/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -36,39 +22,18 @@
    "releaseInfo": "2016"
   },
   {
-   "id": "tt31614143",
+   "id": "tt36721183",
    "type": "series",
-   "name": "The Murder of JonBen\u00e9t Ramsey",
-   "poster": "https://image.tmdb.org/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+   "name": "Liao Zhai",
+   "poster": "https://image.tmdb.org/t/p/w342/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt8014982",
+   "id": "tt33043892",
    "type": "series",
-   "name": "The Body",
-   "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall \u2013 The World Between Us",
-   "poster": "https://image.tmdb.org/t/p/w342/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-   "releaseInfo": "2024"
-  },
-  {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-   "releaseInfo": "2026"
+   "name": "Dexter: Resurrection",
+   "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+   "releaseInfo": "2025"
   },
   {
    "id": "tt52075430",
@@ -85,11 +50,25 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt12324366",
+   "id": "tt11691774",
    "type": "series",
-   "name": "Percy Jackson and the Olympians",
-   "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-   "releaseInfo": "2023"
+   "name": "Only Murders in the Building",
+   "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall \u2013 The World Between Us",
+   "poster": "https://image.tmdb.org/t/p/w342/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt31614143",
+   "type": "series",
+   "name": "The Murder of JonBen\u00e9t Ramsey",
+   "poster": "https://image.tmdb.org/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt16358384",
@@ -99,39 +78,25 @@
    "releaseInfo": "2022"
   },
   {
-   "id": "tt38681839",
+   "id": "tt28288478",
    "type": "series",
-   "name": "The Riot",
-   "poster": "https://image.tmdb.org/t/p/w342/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-   "releaseInfo": "2026"
+   "name": "The Cage",
+   "poster": "https://image.tmdb.org/t/p/w342/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
+   "releaseInfo": "2024"
   },
   {
-   "id": "tt0121955",
+   "id": "tt12324366",
    "type": "series",
-   "name": "South Park",
-   "poster": "https://image.tmdb.org/t/p/w342/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-   "releaseInfo": "1997"
-  },
-  {
-   "id": "tt26743760",
-   "type": "series",
-   "name": "The Apothecary Diaries",
-   "poster": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
    "releaseInfo": "2023"
   },
   {
-   "id": "tt11041332",
+   "id": "tt7631058",
    "type": "series",
-   "name": "Yellowjackets",
-   "poster": "https://image.tmdb.org/t/p/w342/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-   "releaseInfo": "2021"
-  },
-  {
-   "id": "tt40476444",
-   "type": "series",
-   "name": "Garfield",
-   "poster": "https://image.tmdb.org/t/p/w342/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
-   "releaseInfo": "2026"
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+   "releaseInfo": "2022"
   },
   {
    "id": "tt9813792",
@@ -139,6 +104,27 @@
    "name": "FROM",
    "poster": "https://image.tmdb.org/t/p/w342/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "releaseInfo": "2022"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt4276618",
+   "type": "series",
+   "name": "Strike",
+   "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+   "releaseInfo": "2017"
+  },
+  {
+   "id": "tt31710249",
+   "type": "series",
+   "name": "Stick",
+   "poster": "https://image.tmdb.org/t/p/w342/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+   "releaseInfo": "2025"
   }
  ]
 }
