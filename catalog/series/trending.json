@@ -4,7 +4,7 @@
    "id": "tt47723123",
    "type": "series",
    "name": "Eshref Tek",
-   "poster": "https://image.tmdb.org/t/p/w342/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -22,10 +22,10 @@
    "releaseInfo": "2016"
   },
   {
-   "id": "tt36721183",
+   "id": "tt13918446",
    "type": "series",
-   "name": "Liao Zhai",
-   "poster": "https://image.tmdb.org/t/p/w342/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
+   "name": "Harry Potter",
+   "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -36,17 +36,38 @@
    "releaseInfo": "2025"
   },
   {
-   "id": "tt52075430",
+   "id": "tt16358384",
    "type": "series",
-   "name": "Grifters",
-   "poster": "https://image.tmdb.org/t/p/w342/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
+   "name": "Tulsa King",
+   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt12324366",
+   "type": "series",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt27792190",
+   "type": "series",
+   "name": "Maxton Hall \u2013 The World Between Us",
+   "poster": "https://image.tmdb.org/t/p/w342/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt41427617",
+   "type": "series",
+   "name": "Yunchu's Vengeance",
+   "poster": "https://image.tmdb.org/t/p/w342/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt13918446",
+   "id": "tt36634761",
    "type": "series",
-   "name": "Harry Potter",
-   "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+   "name": "Unaccustomed Earth",
+   "poster": "https://image.tmdb.org/t/p/w342/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -57,13 +78,6 @@
    "releaseInfo": "2021"
   },
   {
-   "id": "tt27792190",
-   "type": "series",
-   "name": "Maxton Hall \u2013 The World Between Us",
-   "poster": "https://image.tmdb.org/t/p/w342/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-   "releaseInfo": "2024"
-  },
-  {
    "id": "tt31614143",
    "type": "series",
    "name": "The Murder of JonBen\u00e9t Ramsey",
@@ -71,39 +85,46 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt16358384",
+   "id": "tt39973316",
    "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-   "releaseInfo": "2022"
+   "name": "Hide and See!",
+   "poster": "https://image.tmdb.org/t/p/w342/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+   "releaseInfo": "2026"
   },
   {
-   "id": "tt28288478",
+   "id": "tt32375763",
    "type": "series",
-   "name": "The Cage",
-   "poster": "https://image.tmdb.org/t/p/w342/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
-   "releaseInfo": "2024"
+   "name": "12 12 12",
+   "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "releaseInfo": "2026"
   },
   {
-   "id": "tt12324366",
+   "id": "tt52075430",
    "type": "series",
-   "name": "Percy Jackson and the Olympians",
-   "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+   "name": "Grifters",
+   "poster": "https://image.tmdb.org/t/p/w342/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt26743760",
+   "type": "series",
+   "name": "The Apothecary Diaries",
+   "poster": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
    "releaseInfo": "2023"
   },
   {
-   "id": "tt7631058",
+   "id": "tt35609216",
    "type": "series",
-   "name": "The Lord of the Rings: The Rings of Power",
-   "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-   "releaseInfo": "2022"
+   "name": "Quiztopia",
+   "poster": "https://image.tmdb.org/t/p/w342/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
+   "releaseInfo": "2026"
   },
   {
-   "id": "tt9813792",
+   "id": "tt36721183",
    "type": "series",
-   "name": "FROM",
-   "poster": "https://image.tmdb.org/t/p/w342/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-   "releaseInfo": "2022"
+   "name": "Liao Zhai",
+   "poster": "https://image.tmdb.org/t/p/w342/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt8014982",
@@ -111,20 +132,6 @@
    "name": "The Body",
    "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
    "releaseInfo": "2026"
-  },
-  {
-   "id": "tt4276618",
-   "type": "series",
-   "name": "Strike",
-   "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-   "releaseInfo": "2017"
-  },
-  {
-   "id": "tt31710249",
-   "type": "series",
-   "name": "Stick",
-   "poster": "https://image.tmdb.org/t/p/w342/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-   "releaseInfo": "2025"
   }
  ]
 }
