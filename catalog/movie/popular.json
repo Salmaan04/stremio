@@ -11,7 +11,7 @@
    "id": "tt31378509",
    "type": "movie",
    "name": "Dune: Part Three",
-   "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -22,13 +22,6 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt37593192",
-   "type": "movie",
-   "name": "Bad Day",
-   "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "tt38973703",
    "type": "movie",
    "name": "Proxies",
@@ -36,10 +29,10 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt34890576",
+   "id": "tt37593192",
    "type": "movie",
-   "name": "Clayface",
-   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+   "name": "Bad Day",
+   "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -47,6 +40,13 @@
    "type": "movie",
    "name": "The Hunger Games: Sunrise on the Reaping",
    "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt34890576",
+   "type": "movie",
+   "name": "Clayface",
+   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -71,6 +71,13 @@
    "releaseInfo": "2024"
   },
   {
+   "id": "tt27988879",
+   "type": "movie",
+   "name": "Ramayana: Rise of a Legend",
+   "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt1160419",
    "type": "movie",
    "name": "Dune",
@@ -85,13 +92,6 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt13186306",
-   "type": "movie",
-   "name": "War of the Worlds",
-   "poster": "https://image.tmdb.org/t/p/w342/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-   "releaseInfo": "2025"
-  },
-  {
    "id": "tt2056785",
    "type": "movie",
    "name": "Wildwood",
@@ -99,32 +99,11 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt35866986",
+   "id": "tt13186306",
    "type": "movie",
-   "name": "How to Rob a Bank",
-   "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt0816692",
-   "type": "movie",
-   "name": "Interstellar",
-   "poster": "https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
-   "releaseInfo": "2014"
-  },
-  {
-   "id": "tt16995302",
-   "type": "movie",
-   "name": "The Man with the Bag",
-   "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt34385689",
-   "type": "movie",
-   "name": "Paper Tiger",
-   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-   "releaseInfo": "2026"
+   "name": "War of the Worlds",
+   "poster": "https://image.tmdb.org/t/p/w342/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+   "releaseInfo": "2025"
   },
   {
    "id": "tt4154756",
@@ -134,10 +113,31 @@
    "releaseInfo": "2018"
   },
   {
-   "id": "tt45368240",
+   "id": "tt0816692",
    "type": "movie",
-   "name": "You Can See Everything",
-   "poster": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+   "name": "Interstellar",
+   "poster": "https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt15398776",
+   "type": "movie",
+   "name": "Oppenheimer",
+   "poster": "https://image.tmdb.org/t/p/w342/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt35538033",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt16995302",
+   "type": "movie",
+   "name": "The Man with the Bag",
+   "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
    "releaseInfo": "2026"
   }
  ]
