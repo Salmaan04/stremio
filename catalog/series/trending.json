@@ -1,17 +1,17 @@
 {
  "metas": [
   {
-   "id": "tt35685457",
-   "type": "series",
-   "name": "Tantara",
-   "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "tt47723123",
    "type": "series",
    "name": "Eshref Tek",
    "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -22,18 +22,18 @@
    "releaseInfo": "2025"
   },
   {
+   "id": "tt35685457",
+   "type": "series",
+   "name": "Tantara",
+   "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
    "releaseInfo": "2022"
-  },
-  {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-   "releaseInfo": "2026"
   },
   {
    "id": "tt5332206",
@@ -50,10 +50,10 @@
    "releaseInfo": "2023"
   },
   {
-   "id": "tt26598805",
+   "id": "tt13918446",
    "type": "series",
-   "name": "Nocturne",
-   "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+   "name": "Harry Potter",
+   "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -64,46 +64,18 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt13918446",
+   "id": "tt26598805",
    "type": "series",
-   "name": "Harry Potter",
-   "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+   "name": "Nocturne",
+   "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt8014982",
+   "id": "tt7441658",
    "type": "series",
-   "name": "The Body",
-   "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt9813792",
-   "type": "series",
-   "name": "FROM",
-   "poster": "https://image.tmdb.org/t/p/w342/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-   "releaseInfo": "2022"
-  },
-  {
-   "id": "tt11691774",
-   "type": "series",
-   "name": "Only Murders in the Building",
-   "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-   "releaseInfo": "2021"
-  },
-  {
-   "id": "tt31510539",
-   "type": "series",
-   "name": "Family Matters",
-   "poster": "https://image.tmdb.org/t/p/w342/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
-   "releaseInfo": "2024"
-  },
-  {
-   "id": "tt36634761",
-   "type": "series",
-   "name": "Unaccustomed Earth",
-   "poster": "https://image.tmdb.org/t/p/w342/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-   "releaseInfo": "2026"
+   "name": "Black Clover",
+   "poster": "https://image.tmdb.org/t/p/w342/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+   "releaseInfo": "2017"
   },
   {
    "id": "tt36721183",
@@ -113,24 +85,52 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt39973316",
+   "id": "tt23112594",
    "type": "series",
-   "name": "Hide and See!",
-   "poster": "https://image.tmdb.org/t/p/w342/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+   "name": "VisionQuest",
+   "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt12324366",
+   "id": "tt31510539",
    "type": "series",
-   "name": "Percy Jackson and the Olympians",
-   "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-   "releaseInfo": "2023"
+   "name": "Family Matters",
+   "poster": "https://image.tmdb.org/t/p/w342/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
+   "releaseInfo": "2024"
   },
   {
-   "id": "tt36881756",
+   "id": "tt9813792",
    "type": "series",
-   "name": "ted: the animated series",
-   "poster": "https://image.tmdb.org/t/p/w342/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+   "name": "FROM",
+   "poster": "https://image.tmdb.org/t/p/w342/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt41939482",
+   "type": "series",
+   "name": "Sacred Jewel",
+   "poster": "https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt0388629",
+   "type": "series",
+   "name": "One Piece",
+   "poster": "https://image.tmdb.org/t/p/w342/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+   "releaseInfo": "1999"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
    "releaseInfo": "2026"
   }
  ]
