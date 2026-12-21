@@ -29,10 +29,10 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt37593192",
+   "id": "tt33764258",
    "type": "movie",
-   "name": "Bad Day",
-   "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+   "name": "The Odyssey",
+   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -43,11 +43,18 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt33764258",
+   "id": "tt18270542",
    "type": "movie",
-   "name": "The Odyssey",
-   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "name": "Ray Gunn",
+   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
    "releaseInfo": "2026"
+  },
+  {
+   "id": "tt15239678",
+   "type": "movie",
+   "name": "Dune: Part Two",
+   "poster": "https://image.tmdb.org/t/p/w342/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+   "releaseInfo": "2024"
   },
   {
    "id": "tt34890576",
@@ -57,11 +64,11 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt15239678",
+   "id": "tt37593192",
    "type": "movie",
-   "name": "Dune: Part Two",
-   "poster": "https://image.tmdb.org/t/p/w342/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-   "releaseInfo": "2024"
+   "name": "Bad Day",
+   "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt0099785",
@@ -113,10 +120,10 @@
    "releaseInfo": "2014"
   },
   {
-   "id": "tt2056785",
+   "id": "tt35538033",
    "type": "movie",
-   "name": "Wildwood",
-   "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+   "name": "Resident Evil",
+   "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -125,13 +132,6 @@
    "name": "Inception",
    "poster": "https://image.tmdb.org/t/p/w342/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
    "releaseInfo": "2010"
-  },
-  {
-   "id": "tt34385689",
-   "type": "movie",
-   "name": "Paper Tiger",
-   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-   "releaseInfo": "2026"
   },
   {
    "id": "tt15398776",
