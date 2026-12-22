@@ -1,24 +1,17 @@
 {
  "metas": [
   {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt33043892",
-   "type": "series",
-   "name": "Dexter: Resurrection",
-   "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-   "releaseInfo": "2025"
-  },
-  {
    "id": "tt47723123",
    "type": "series",
    "name": "Eshref Tek",
    "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -29,25 +22,11 @@
    "releaseInfo": "2022"
   },
   {
-   "id": "tt13918446",
+   "id": "tt33043892",
    "type": "series",
-   "name": "Harry Potter",
-   "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt4406178",
-   "type": "series",
-   "name": "The Gilded Age",
-   "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-   "releaseInfo": "2022"
-  },
-  {
-   "id": "tt35685457",
-   "type": "series",
-   "name": "Tantara",
-   "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-   "releaseInfo": "2026"
+   "name": "Dexter: Resurrection",
+   "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+   "releaseInfo": "2025"
   },
   {
    "id": "tt5332206",
@@ -57,10 +36,38 @@
    "releaseInfo": "2016"
   },
   {
-   "id": "tt41939482",
+   "id": "tt13918446",
    "type": "series",
-   "name": "Sacred Jewel",
-   "poster": "https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+   "name": "Harry Potter",
+   "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt35685457",
+   "type": "series",
+   "name": "Tantara",
+   "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt36721183",
+   "type": "series",
+   "name": "Liao Zhai",
+   "poster": "https://image.tmdb.org/t/p/w342/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -71,45 +78,10 @@
    "releaseInfo": "2023"
   },
   {
-   "id": "tt8014982",
+   "id": "tt23112594",
    "type": "series",
-   "name": "The Body",
-   "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt26598805",
-   "type": "series",
-   "name": "Nocturne",
-   "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt15428778",
-   "type": "series",
-   "name": "Mayfair Witches",
-   "poster": "https://image.tmdb.org/t/p/w342/izvjj53bs0XpMxHNuh80hE31AxA.jpg",
-   "releaseInfo": "2023"
-  },
-  {
-   "id": "tt32375763",
-   "type": "series",
-   "name": "12 12 12",
-   "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt36881756",
-   "type": "series",
-   "name": "ted: the animated series",
-   "poster": "https://image.tmdb.org/t/p/w342/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt36721183",
-   "type": "series",
-   "name": "Liao Zhai",
-   "poster": "https://image.tmdb.org/t/p/w342/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
+   "name": "VisionQuest",
+   "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -120,18 +92,46 @@
    "releaseInfo": "2025"
   },
   {
-   "id": "tt7441658",
+   "id": "tt7631058",
    "type": "series",
-   "name": "Black Clover",
-   "poster": "https://image.tmdb.org/t/p/w342/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
-   "releaseInfo": "2017"
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+   "releaseInfo": "2022"
   },
   {
-   "id": "tt9813792",
+   "id": "tt36881756",
    "type": "series",
-   "name": "FROM",
-   "poster": "https://image.tmdb.org/t/p/w342/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+   "name": "ted: the animated series",
+   "poster": "https://image.tmdb.org/t/p/w342/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt26598805",
+   "type": "series",
+   "name": "Nocturne",
+   "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt4406178",
+   "type": "series",
+   "name": "The Gilded Age",
+   "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
    "releaseInfo": "2022"
+  },
+  {
+   "id": "tt31938062",
+   "type": "series",
+   "name": "The Pitt",
+   "poster": "https://image.tmdb.org/t/p/w342/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt0096697",
+   "type": "series",
+   "name": "The Simpsons",
+   "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+   "releaseInfo": "1989"
   }
  ]
 }
