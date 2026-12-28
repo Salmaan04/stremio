@@ -22,20 +22,6 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt35685457",
-   "type": "series",
-   "name": "Tantara",
-   "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "tt8962124",
    "type": "series",
    "name": "Emily in Paris",
@@ -47,6 +33,20 @@
    "type": "series",
    "name": "12 12 12",
    "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt35685457",
+   "type": "series",
+   "name": "Tantara",
+   "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -71,32 +71,18 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt44981510",
+   "id": "tt11691774",
    "type": "series",
-   "name": "On Your Ground",
-   "poster": "https://image.tmdb.org/t/p/w342/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+   "name": "Only Murders in the Building",
+   "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt18224594",
+   "type": "series",
+   "name": "Blade Runner 2099",
+   "poster": "https://image.tmdb.org/t/p/w342/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
    "releaseInfo": "2026"
-  },
-  {
-   "id": "tt26743760",
-   "type": "series",
-   "name": "The Apothecary Diaries",
-   "poster": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
-   "releaseInfo": "2023"
-  },
-  {
-   "id": "tt27846061",
-   "type": "series",
-   "name": "Ludwig",
-   "poster": "https://image.tmdb.org/t/p/w342/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
-   "releaseInfo": "2024"
-  },
-  {
-   "id": "tt16358384",
-   "type": "series",
-   "name": "Tulsa King",
-   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-   "releaseInfo": "2022"
   },
   {
    "id": "tt9813792",
@@ -106,32 +92,18 @@
    "releaseInfo": "2022"
   },
   {
-   "id": "tt23112594",
+   "id": "tt16358384",
    "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-   "releaseInfo": "2026"
+   "name": "Tulsa King",
+   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+   "releaseInfo": "2022"
   },
   {
-   "id": "tt36721183",
+   "id": "tt32766897",
    "type": "series",
-   "name": "Liao Zhai",
-   "poster": "https://image.tmdb.org/t/p/w342/SLUwjcKFz8y7zGfjlYSPFNJXyC.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt41939482",
-   "type": "series",
-   "name": "Sacred Jewel",
-   "poster": "https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt0434665",
-   "type": "series",
-   "name": "Bleach",
-   "poster": "https://image.tmdb.org/t/p/w342/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
-   "releaseInfo": "2004"
+   "name": "Ranma1/2",
+   "poster": "https://image.tmdb.org/t/p/w342/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
+   "releaseInfo": "2024"
   },
   {
    "id": "tt8014982",
@@ -139,6 +111,34 @@
    "name": "The Body",
    "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
    "releaseInfo": "2026"
+  },
+  {
+   "id": "tt5607616",
+   "type": "series",
+   "name": "Re:ZERO -Starting Life in Another World-",
+   "poster": "https://image.tmdb.org/t/p/w342/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt26743760",
+   "type": "series",
+   "name": "The Apothecary Diaries",
+   "poster": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt44981510",
+   "type": "series",
+   "name": "On Your Ground",
+   "poster": "https://image.tmdb.org/t/p/w342/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt23664162",
+   "type": "series",
+   "name": "The \u00c5re Murders",
+   "poster": "https://image.tmdb.org/t/p/w342/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
+   "releaseInfo": "2025"
   }
  ]
 }
