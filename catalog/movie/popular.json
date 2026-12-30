@@ -4,7 +4,7 @@
    "id": "tt21357150",
    "type": "movie",
    "name": "Avengers: Doomsday",
-   "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -29,24 +29,17 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt0099785",
+   "id": "tt32558705",
    "type": "movie",
-   "name": "Home Alone",
-   "poster": "https://image.tmdb.org/t/p/w342/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-   "releaseInfo": "1990"
-  },
-  {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+   "name": "The Hunger Games: Sunrise on the Reaping",
+   "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt33764258",
+   "id": "tt26735127",
    "type": "movie",
-   "name": "The Odyssey",
-   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "name": "Jumanji: Open World",
+   "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -57,10 +50,31 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt38973703",
+   "id": "tt0099785",
    "type": "movie",
-   "name": "Proxies",
-   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+   "name": "Home Alone",
+   "poster": "https://image.tmdb.org/t/p/w342/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+   "releaseInfo": "1990"
+  },
+  {
+   "id": "tt38773219",
+   "type": "movie",
+   "name": "Ebenezer",
+   "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt31450459",
+   "type": "movie",
+   "name": "Digger",
+   "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -71,17 +85,24 @@
    "releaseInfo": "2024"
   },
   {
-   "id": "tt32558705",
+   "id": "tt0241527",
    "type": "movie",
-   "name": "The Hunger Games: Sunrise on the Reaping",
-   "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://image.tmdb.org/t/p/w342/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+   "releaseInfo": "2001"
+  },
+  {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt38773219",
+   "id": "tt38973703",
    "type": "movie",
-   "name": "Ebenezer",
-   "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+   "name": "Proxies",
+   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -99,13 +120,6 @@
    "releaseInfo": "2025"
   },
   {
-   "id": "tt0241527",
-   "type": "movie",
-   "name": "Harry Potter and the Philosopher's Stone",
-   "poster": "https://image.tmdb.org/t/p/w342/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
-   "releaseInfo": "2001"
-  },
-  {
    "id": "tt12042730",
    "type": "movie",
    "name": "Project Hail Mary",
@@ -118,20 +132,6 @@
    "name": "Avengers: Infinity War",
    "poster": "https://image.tmdb.org/t/p/w342/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
    "releaseInfo": "2018"
-  },
-  {
-   "id": "tt27988879",
-   "type": "movie",
-   "name": "Ramayana: Rise of a Legend",
-   "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt0104431",
-   "type": "movie",
-   "name": "Home Alone 2: Lost in New York",
-   "poster": "https://image.tmdb.org/t/p/w342/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
-   "releaseInfo": "1992"
   },
   {
    "id": "tt0816692",
