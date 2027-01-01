@@ -15,32 +15,18 @@
    "releaseInfo": "2025"
   },
   {
-   "id": "tt5332206",
+   "id": "tt7441658",
    "type": "series",
-   "name": "Signal",
-   "poster": "https://image.tmdb.org/t/p/w342/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-   "releaseInfo": "2016"
+   "name": "Black Clover",
+   "poster": "https://image.tmdb.org/t/p/w342/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+   "releaseInfo": "2017"
   },
   {
-   "id": "tt38490648",
+   "id": "tt30495117",
    "type": "series",
-   "name": "We Live in Nanjing",
-   "poster": "https://image.tmdb.org/t/p/w342/iE38sP4dLeWktFfdaKtKZ2KUyBP.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt43630561",
-   "type": "series",
-   "name": "The Day",
-   "poster": "https://image.tmdb.org/t/p/w342/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt8962124",
-   "type": "series",
-   "name": "Emily in Paris",
-   "poster": "https://image.tmdb.org/t/p/w342/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-   "releaseInfo": "2020"
+   "name": "The Twin",
+   "poster": "https://image.tmdb.org/t/p/w342/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+   "releaseInfo": "2027"
   },
   {
    "id": "tt47723123",
@@ -50,10 +36,24 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt32375763",
+   "id": "tt23664162",
    "type": "series",
-   "name": "12 12 12",
-   "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "name": "The \u00c5re Murders",
+   "poster": "https://image.tmdb.org/t/p/w342/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt5332206",
+   "type": "series",
+   "name": "Signal",
+   "poster": "https://image.tmdb.org/t/p/w342/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
    "releaseInfo": "2026"
   },
   {
@@ -64,60 +64,11 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt9813792",
+   "id": "tt8962124",
    "type": "series",
-   "name": "FROM",
-   "poster": "https://image.tmdb.org/t/p/w342/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-   "releaseInfo": "2022"
-  },
-  {
-   "id": "tt7441658",
-   "type": "series",
-   "name": "Black Clover",
-   "poster": "https://image.tmdb.org/t/p/w342/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
-   "releaseInfo": "2017"
-  },
-  {
-   "id": "tt37196475",
-   "type": "series",
-   "name": "Frisco King",
-   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt26598805",
-   "type": "series",
-   "name": "Nocturne",
-   "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt37626996",
-   "type": "series",
-   "name": "Us in Wonderland",
-   "poster": "https://image.tmdb.org/t/p/w342/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt37140489",
-   "type": "series",
-   "name": "Purple Dahlia",
-   "poster": "https://image.tmdb.org/t/p/w342/26EALpY7vBaaboL9YE9HMopp5LE.jpg",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt31938062",
-   "type": "series",
-   "name": "The Pitt",
-   "poster": "https://image.tmdb.org/t/p/w342/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-   "releaseInfo": "2026"
+   "name": "Emily in Paris",
+   "poster": "https://image.tmdb.org/t/p/w342/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+   "releaseInfo": "2020"
   },
   {
    "id": "tt7631058",
@@ -127,11 +78,67 @@
    "releaseInfo": "2022"
   },
   {
-   "id": "tt23664162",
+   "id": "tt23112594",
    "type": "series",
-   "name": "The \u00c5re Murders",
-   "poster": "https://image.tmdb.org/t/p/w342/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
-   "releaseInfo": "2025"
+   "name": "VisionQuest",
+   "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt21263178",
+   "type": "series",
+   "name": "Black Snow",
+   "poster": "https://image.tmdb.org/t/p/w342/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt37626996",
+   "type": "series",
+   "name": "Us in Wonderland",
+   "poster": "https://image.tmdb.org/t/p/w342/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt1480925",
+   "type": "series",
+   "name": "MONOGATARI Series",
+   "poster": "https://image.tmdb.org/t/p/w342/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+   "releaseInfo": "2009"
+  },
+  {
+   "id": "tt32375763",
+   "type": "series",
+   "name": "12 12 12",
+   "poster": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt9813792",
+   "type": "series",
+   "name": "FROM",
+   "poster": "https://image.tmdb.org/t/p/w342/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt43630561",
+   "type": "series",
+   "name": "The Day",
+   "poster": "https://image.tmdb.org/t/p/w342/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt43613803",
+   "type": "series",
+   "name": "Fool Night",
+   "poster": "https://image.tmdb.org/t/p/w342/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt8014982",
+   "type": "series",
+   "name": "The Body",
+   "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+   "releaseInfo": "2026"
   }
  ]
 }
